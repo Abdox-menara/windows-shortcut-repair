@@ -1,0 +1,31 @@
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# PowerShell
+*.ps1xml
+*.pssc
+*.psrc
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+*.sln.docstates
+
+# Backup files
+*.backup
+*.bak
+
+# Reports (generated)
+*.csv
+*.json
+*.html
+
+# Shortcut backups
+.shortcut-backups/
+
+# Logs
+*.log
